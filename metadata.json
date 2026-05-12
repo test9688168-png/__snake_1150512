@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake Arcade",
+  "description": "A polished, responsive Snake game built with React, TypeScript, and HTML5 Canvas featuring a modern neon aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
